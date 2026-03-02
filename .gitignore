@@ -1,0 +1,25 @@
+# NextAuth
+next-env.d.ts
+
+# Prisma
+generated/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build output
+.next/
+out/
+dist/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
